@@ -1,2 +1,3 @@
 # AoC-2026
-ballin
+
+Collection of badly-formatted puzzle-solving scribbles.
